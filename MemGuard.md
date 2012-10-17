@@ -1,11 +1,18 @@
+MemGuard is a memory bandwidth reservation system for multi-core platforms. It allows each core to reserve a fraction of memory bandwidth that can be guaranteed without worrying about interference from memory accesses on other cores. The detail of the system can be found in a paper that is under submission to RTAS. 
 
-    This version of memguard is used for RTAS2013 paper.
-    It support per-core and per-task memory bandwidth assignment with
-    reclaiming features.
+For this moment, basic installation and usage is described in the following.
 
-    It can only be loaded as a module after you compile the kernel with
-    CONFIG_SCHED_EVENT_THROTTLE=y enabled.
+Installation
+============
+    Compile the kernel with CONFIG_SCHED_EVENT_THROTTLE=y enabled.
+    After boot with the new kernel, compile the memsched kernel module as follows. 
+    # cd kernel/sched/memsched
+    # make
+    Load the module by doing
+    # insmod memsched.ko
 
+Usage
+============
     Once it is loaded, it provides several configuration interfaces as follows:
 
     - per-core bandwidth assignment.
