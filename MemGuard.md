@@ -23,6 +23,9 @@ Usage
       assign 70%,10%,10%,10% of guaranteed bandwidth(r_min) for Core 0,1,2,3
       # echo 70 10 10 10 > /sys/kernel/debug/memsched/limit
 
+      assign weights(1:2:4:8) for Core 0,1,2,3
+      # echo 1 2 4 8 > /sys/kernel/debug/memsched/share
+
     - per-task mode (use task priority as core's memory weight)
 
       enable per-task mode
