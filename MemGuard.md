@@ -45,7 +45,7 @@ Usage
 
     - exclusive mode control
 
-      share b/w sharing mode in the paper
+      spare b/w sharing mode in the paper
       # echo exclusive 2 > /sys/kernel/debug/memsched/control
 
       last exclusive. last core exclusively use the rest b/w (not in the paper)
