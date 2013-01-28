@@ -1,4 +1,4 @@
-MemGuard is a memory bandwidth reservation system for multi-core platforms. It allows each core to reserve a fraction of memory bandwidth that can be guaranteed without worrying about interference from memory accesses on other cores. The detail of the system can be found at [here](https://wiki.engr.illinois.edu/download/attachments/175669298/memguard-rtas13.pdf?version=1&modificationDate=1358575413000).
+MemGuard is a memory bandwidth reservation system for multi-core platforms. It allows each core to reserve a fraction of memory bandwidth that can be guaranteed without worrying about interference from memory accesses on other cores. 
 
 Basic installation and usage are provided in the following.
 
@@ -56,4 +56,4 @@ Usage
 
 Paper
 ============
-*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha. "MemGuard: Memory Bandwidth Reservation System for Efficient Performance Isolation in Multi-core Platforms", _Real-Time and Embedded Technology and Applications Symposium (RTAS)_. 2013 (to appear)|[pdf](http://web.engr.illinois.edu/~heechul/memguard-rtas13.pdf)
+*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha. "MemGuard: Memory Bandwidth Reservation System for Efficient Performance Isolation in Multi-core Platforms", _Real-Time and Embedded Technology and Applications Symposium (RTAS)_. 2013|([pdf](http://web.engr.illinois.edu/~heechul/memguard-rtas13.pdf))
