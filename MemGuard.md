@@ -53,3 +53,7 @@ Usage
 
       last exclusive. last core exclusively use the rest b/w (not in the paper)
       # echo exclusive 1 > /sys/kernel/debug/memsched/control
+
+Paper
+============
+*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha. "MemGuard: Memory Bandwidth Reservation System for Efficient Performance Isolation in Multi-core Platforms", _Real-Time and Embedded Technology and Applications Symposium (RTAS)_. 2013 (to appear)
