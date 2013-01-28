@@ -1,6 +1,6 @@
 MemGuard is a memory bandwidth reservation system for multi-core platforms. It allows each core to reserve a fraction of memory bandwidth that can be guaranteed without worrying about interference from memory accesses on other cores. The detail of the system can be found at [here](https://wiki.engr.illinois.edu/download/attachments/175669298/memguard-rtas13.pdf?version=1&modificationDate=1358575413000).
 
-For this moment, basic installation and usage are provided in the following.
+Basic installation and usage are provided in the following.
 
 Installation
 ============
