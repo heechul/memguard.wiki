@@ -56,4 +56,4 @@ Usage
 
 Paper
 ============
-*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha. "MemGuard: Memory Bandwidth Reservation System for Efficient Performance Isolation in Multi-core Platforms", _Real-Time and Embedded Technology and Applications Symposium (RTAS)_. 2013 (to appear)[pdf](http://web.engr.illinois.edu/~heechul/memguard-rtas13.pdf)
+*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha. "MemGuard: Memory Bandwidth Reservation System for Efficient Performance Isolation in Multi-core Platforms", _Real-Time and Embedded Technology and Applications Symposium (RTAS)_. 2013 (to appear)|[pdf](http://web.engr.illinois.edu/~heechul/memguard-rtas13.pdf)
