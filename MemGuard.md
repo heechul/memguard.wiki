@@ -9,4 +9,4 @@ Paper
 
 *  Heechul Yun, "Improving Real-Time Performance on Multicore Platforms Using MemGuard," _Real-Time Linux Workshop (RTLWS)_, 2013,([pdf](http://www.ittc.ku.edu/~heechul/papers/rtlws2013improving.pdf))
 
-*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha, "Memory Bandwidth Management for Efficient Performance Isolation in Multi-core Platforms," Submitted,([pdf](http://www.ittc.ku.edu/~heechul/papers/memguard-tc2013-submitted.pdf))
+*  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha, "Memory Bandwidth Management for Efficient Performance Isolation in Multi-core Platforms," _Submitted to Transactions on Computer_,([pdf](http://www.ittc.ku.edu/~heechul/papers/memguard-tc2013-submitted.pdf))
