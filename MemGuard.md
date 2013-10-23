@@ -4,9 +4,6 @@ Basic installation and usage are provided in the following.
 
 Installation
 ============
-    Compile the kernel with CONFIG_SCHED_EVENT_THROTTLE=y enabled.
-    After boot with the new kernel, compile the memsched kernel module as follows. 
-    # cd kernel/sched/memsched
     # make
     Load the module by doing
     # insmod memsched.ko
