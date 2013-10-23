@@ -1,6 +1,6 @@
 MemGuard is a memory bandwidth reservation system for multi-core platforms. It allows each core to reserve a fraction of memory bandwidth that can be guaranteed without worrying about interference from memory accesses on other cores.  
 
-See README.txt (https://github.com/heechul/memguard) for installation and basic usage instruction
+See README (https://github.com/heechul/memguard) for installation and basic usage instruction
 
 Paper
 ============
