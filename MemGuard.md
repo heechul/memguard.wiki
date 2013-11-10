@@ -5,8 +5,8 @@ See README (https://github.com/heechul/memguard) for installation and basic usag
 Papers
 ============
 *  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha, "MemGuard: Memory Bandwidth Reservation System for Efficient Performance Isolation in Multi-core Platforms," _Real-Time and Embedded Technology and Applications Symposium (RTAS)_, April, 2013, ([pdf](http://www.ittc.ku.edu/~heechul/papers/memguard-rtas13.pdf), 
-[ppt](http://www.ittc.ku.edu/~heechul/papers/MemGuard-RTAS13-web.pptx))
+[ppt](http://www.slideshare.net/saiparan/mem-guard-rtas13web-25212473))
 
-*  Heechul Yun, "Improving Real-Time Performance on Multicore Platforms Using MemGuard," _Real-Time Linux Workshop (RTLWS)_, October, 2013, ([pdf](http://www.ittc.ku.edu/~heechul/papers/memguard-rtlws13.pdf), [ppt](http://www.ittc.ku.edu/~heechul/papers/MemGuard-RTLWS13-web.pptx))
+*  Heechul Yun, "Improving Real-Time Performance on Multicore Platforms Using MemGuard," _Real-Time Linux Workshop (RTLWS)_, October, 2013, ([pdf](http://www.ittc.ku.edu/~heechul/papers/memguard-rtlws13.pdf), [ppt](http://www.slideshare.net/saiparan/rtlws2013-mem-guard))
 
 *  Heechul Yun, Yao Gang, Rodolfo Pellizzoni, Marco Caccamo, and Lui Sha, "Memory Bandwidth Management for Efficient Performance Isolation in Multi-core Platforms," _In submission_, ([pdf](http://www.ittc.ku.edu/~heechul/papers/memguard-tc2013-submitted.pdf))
